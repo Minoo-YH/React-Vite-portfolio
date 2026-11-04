@@ -1,0 +1,72 @@
+export const skillGroups = [
+  {
+    title: "Frontend",
+    color: "green",
+    items: [
+      "React",
+      "React Native",
+      "TypeScript",
+      "JavaScript",
+      "Tailwind CSS",
+      "HTML5",
+      "CSS3",
+    ],
+  },
+  {
+    title: "Backend",
+    color: "blue",
+    items: [
+      "ASP.NET Core",
+      "C#",
+      "Node.js",
+      "Express.js",
+      "Java",
+      "Python",
+      "REST APIs",
+    ],
+  },
+  {
+    title: "Databases",
+    color: "cyan",
+    items: ["SQL Server", "PostgreSQL", "MongoDB", "MySQL"],
+  },
+  {
+    title: "Testing & Software Quality",
+    color: "green",
+    items: [
+      "JUnit 5",
+      "TDD",
+      "Unit Testing",
+      "Integration Testing",
+      "Postman",
+      "Maven",
+    ],
+  },
+  {
+    title: "Cloud & DevOps",
+    color: "purple",
+    items: [
+      "Docker",
+      "Kubernetes",
+      "Azure",
+      "AWS",
+      "Git",
+      "GitHub",
+      "Azure DevOps",
+      "CI/CD",
+    ],
+  },
+  {
+    title: "Engineering Practices",
+    color: "blue",
+    items: [
+      "OOP",
+      "Design Patterns",
+      "Clean Architecture",
+      "Agile",
+      "Scrum",
+      "Git Workflow",
+      "REST Architecture",
+    ],
+  },
+];

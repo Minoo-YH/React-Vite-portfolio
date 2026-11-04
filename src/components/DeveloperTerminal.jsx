@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { useNavigate } from "react-router-dom";
 import {
   FaTerminal,
   FaCircle,
@@ -28,6 +29,7 @@ const terminalLines = [
 
 const DeveloperTerminal = () => {
   const [visibleLines, setVisibleLines] = useState(0);
+  const navigate = useNavigate();
 
   useEffect(() => {
     if (visibleLines >= terminalLines.length) {
@@ -42,14 +44,13 @@ const DeveloperTerminal = () => {
   }, [visibleLines]);
 
   const handleNavigate = (sectionId) => {
-    const section = document.getElementById(sectionId);
+    const routes = {
+      projects: "/projects",
+      about: "/about",
+      contact: "/contact",
+    };
 
-    if (section) {
-      section.scrollIntoView({
-        behavior: "smooth",
-        block: "start",
-      });
-    }
+    navigate(routes[sectionId]);
   };
 
   return (

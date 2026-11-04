@@ -1,367 +1,117 @@
-import { useCallback, useState } from "react";
-import { HashLink } from "react-router-hash-link";
-import { Link } from "react-router-dom";
+import { useState } from "react";
+import { Link, NavLink } from "react-router-dom";
+
+const links = [
+  { label: "Home", to: "/" },
+  { label: "About", to: "/about" },
+  { label: "Skills", to: "/skills" },
+  { label: "Services", to: "/services" },
+  { label: "Projects", to: "/projects" },
+  { label: "Experience", to: "/experience" },
+  { label: "Contact", to: "/contact" },
+];
+
+const linkClass = ({ isActive }) =>
+  `group relative whitespace-nowrap py-2 text-[0.7rem] font-medium uppercase tracking-[0.1em] transition ${
+    isActive ? "portfolio-accent" : "text-white/75 hover:text-white"
+  }`;
 
 const Navbar = () => {
   const [open, setOpen] = useState(false);
 
-  const scrollWithOffset = useCallback((el) => {
-    const y =
-      el.getBoundingClientRect().top +
-      window.pageYOffset -
-      110;
-
-    window.scrollTo({
-      top: y,
-      behavior: "smooth",
-    });
-
-    setOpen(false);
-  }, []);
-
-  const links = [
-    "Home",
-    "About",
-    "Services",
-    "Projects",
-    "Contact",
-  ];
+  const closeMenu = () => setOpen(false);
 
   return (
-    <nav className="fixed top-0 left-0 w-full z-50">
-      <div
-        className="
-          mx-auto
-          max-w-7xl
-          px-3
-          sm:px-5
-          lg:px-6
-          pt-3
-          sm:pt-4
-          lg:pt-6
-        "
-      >
-        {/* NAVBAR */}
-        <div
-          className="
-            flex
-            items-center
-            justify-between
-
-            px-4
-            sm:px-6
-            lg:px-8
-
-            py-3
-            sm:py-4
-
-            rounded-full
-
-            bg-black/60
-            backdrop-blur-2xl
-
-            border
-            border-white/10
-
-            shadow-[0_0_40px_rgba(34,197,94,0.08)]
-          "
-        >
-          {/* LOGO */}
+    <nav
+      aria-label="Main navigation"
+      onKeyDown={(event) => {
+        if (event.key === "Escape") {
+          closeMenu();
+        }
+      }}
+      className="fixed left-0 top-0 z-50 w-full border-b border-white/10 bg-[#11120f]/95 backdrop-blur-xl"
+    >
+      <div className="mx-auto flex h-16 max-w-[88rem] items-center justify-between gap-5 px-4 sm:px-6 lg:px-8">
           <Link
             to="/"
-            onClick={() => setOpen(false)}
-            className="
-              text-xl
-              sm:text-2xl
-              lg:text-3xl
-
-              font-semibold
-              tracking-wide
-              text-white
-
-              shrink-0
-            "
+            onClick={closeMenu}
+            className="shrink-0 font-serif text-lg font-semibold tracking-tight text-white sm:text-xl"
           >
-            Minoo
+            Minoo Yaghoubi
           </Link>
 
-          {/* DESKTOP MENU */}
-          <div
-            className="
-              hidden
-              lg:flex
-              items-center
-
-              gap-5
-              xl:gap-10
-
-              text-base
-              xl:text-lg
-            "
-          >
+          <div className="hidden items-center gap-3 lg:flex xl:gap-5">
             {links.map((item) => (
-              <HashLink
-                key={item}
-                smooth
-                to={`/#${
-                  item === "Home"
-                    ? ""
-                    : item.toLowerCase()
-                }`}
-                scroll={scrollWithOffset}
-                className="
-                  relative
-                  whitespace-nowrap
-
-                  text-white/80
-                  hover:text-white
-
-                  font-medium
-
-                  transition
-                  duration-300
-
-                  group
-                "
+              <NavLink
+                key={item.to}
+                to={item.to}
+                end={item.to === "/"}
+                className={linkClass}
               >
-                {item}
-
-                <span
-                  className="
-                    absolute
-                    left-0
-                    -bottom-1
-
-                    w-0
-                    h-[2px]
-
-                    bg-gradient-to-r
-                    from-green-400
-                    to-blue-500
-
-                    transition-all
-                    duration-300
-
-                    group-hover:w-full
-
-                    shadow-[0_0_12px_#22c55e]
-                  "
-                />
-              </HashLink>
+                {({ isActive }) => (
+                  <>
+                    {item.label}
+                    <span
+                      aria-hidden="true"
+                      className={`absolute -bottom-1 left-0 h-px bg-[#a8b79c] transition-all ${
+                        isActive ? "w-full" : "w-0 group-hover:w-full"
+                      }`}
+                    />
+                  </>
+                )}
+              </NavLink>
             ))}
-
-            {/* HOBBY */}
-            <Link
-              to="/hobby"
-              className="
-                relative
-                whitespace-nowrap
-
-                text-white/80
-                hover:text-white
-
-                font-medium
-
-                transition
-
-                group
-              "
-            >
-              Hobby
-
-              <span
-                className="
-                  absolute
-                  left-0
-                  -bottom-1
-
-                  w-0
-                  h-[2px]
-
-                  bg-gradient-to-r
-                  from-green-400
-                  to-blue-500
-
-                  transition-all
-                  duration-300
-
-                  group-hover:w-full
-                "
-              />
-            </Link>
+            <NavLink to="/hobby" className={linkClass}>
+              {({ isActive }) => (
+                <>
+                  Hobby
+                  <span
+                    aria-hidden="true"
+                    className={`absolute -bottom-1 left-0 h-px bg-[#a8b79c] transition-all ${
+                      isActive ? "w-full" : "w-0 group-hover:w-full"
+                    }`}
+                  />
+                </>
+              )}
+            </NavLink>
           </div>
 
-          {/* RIGHT */}
-          <div className="flex items-center gap-3 sm:gap-4">
-            {/* DESKTOP CONTACT */}
-            <HashLink
-              smooth
-              to="/#contact"
-              scroll={scrollWithOffset}
-              className="
-                hidden
-                lg:inline-flex
-
-                items-center
-                justify-center
-
-                px-6
-                xl:px-8
-
-                py-3
-
-                rounded-full
-
-                bg-gradient-to-r
-                from-green-400
-                to-blue-500
-
-                text-black
-                font-semibold
-                text-base
-
-                transition
-                duration-300
-
-                hover:scale-105
-                hover:shadow-[0_0_30px_#22c55e]
-              "
-            >
-              Contact
-            </HashLink>
-
-            {/* MOBILE BUTTON */}
-            <button
-              type="button"
-              aria-label="Toggle navigation"
-              aria-expanded={open}
-              onClick={() => setOpen((prev) => !prev)}
-              className="
-                lg:hidden
-
-                w-9
-                h-9
-                sm:w-10
-                sm:h-10
-
-                flex
-                items-center
-                justify-center
-
-                rounded-full
-
-                text-white
-                text-xl
-                sm:text-2xl
-
-                hover:bg-white/10
-
-                transition
-              "
-            >
-              {open ? "✕" : "☰"}
-            </button>
-          </div>
+          <button
+            type="button"
+            aria-label={open ? "Close navigation" : "Open navigation"}
+            aria-expanded={open}
+            aria-controls="mobile-navigation"
+            onClick={() => setOpen((isOpen) => !isOpen)}
+            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-white/10 text-lg text-white transition hover:border-[#a8b79c]/40 hover:text-[#a8b79c] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#a8b79c] lg:hidden"
+          >
+            {open ? "×" : "☰"}
+          </button>
         </div>
 
-        {/* MOBILE / TABLET MENU */}
-        {open && (
-          <div
-            className="
-              lg:hidden
-
-              mt-3
-
-              rounded-2xl
-
-              bg-black/95
-              backdrop-blur-2xl
-
-              border
-              border-white/10
-
-              px-5
-              sm:px-6
-
-              py-5
-              sm:py-6
-
-              flex
-              flex-col
-
-              gap-4
-              sm:gap-5
-
-              text-base
-              sm:text-lg
-
-              shadow-2xl
-            "
-          >
-            {links.map((item) => (
-              <HashLink
-                key={item}
-                smooth
-                to={`/#${
-                  item === "Home"
-                    ? ""
-                    : item.toLowerCase()
-                }`}
-                scroll={scrollWithOffset}
-                className="
-                  text-white
-                  hover:text-green-400
-                  font-medium
-                  transition
-                "
+        <div
+          id="mobile-navigation"
+          className={`absolute left-0 right-0 top-full ${
+            open ? "flex" : "hidden"
+          } max-h-[calc(100svh-5rem)] flex-col gap-1 overflow-y-auto border-b border-white/10 bg-[#11120f] p-4 shadow-xl lg:hidden`}
+        >
+            {[...links, { label: "Hobby", to: "/hobby" }].map((item) => (
+              <NavLink
+                key={item.to}
+                to={item.to}
+                end={item.to === "/"}
+                onClick={closeMenu}
+                className={({ isActive }) =>
+                  `rounded-lg border-b border-white/[0.06] px-3 py-3 text-sm font-medium uppercase tracking-[0.08em] transition ${
+                    isActive
+                      ? "text-[#a8b79c]"
+                      : "text-white/75 hover:text-white"
+                  }`
+                }
               >
-                {item}
-              </HashLink>
+                {item.label}
+              </NavLink>
             ))}
-
-            <Link
-              to="/hobby"
-              onClick={() => setOpen(false)}
-              className="
-                text-white
-                hover:text-green-400
-                font-medium
-                transition
-              "
-            >
-              Hobby
-            </Link>
-
-            {/* MOBILE CONTACT */}
-            <HashLink
-              smooth
-              to="/#contact"
-              scroll={scrollWithOffset}
-              className="
-                mt-2
-
-                w-full
-
-                text-center
-
-                px-6
-                py-3
-
-                rounded-full
-
-                bg-gradient-to-r
-                from-green-400
-                to-blue-500
-
-                text-black
-                font-semibold
-              "
-            >
-              Contact
-            </HashLink>
-          </div>
-        )}
-      </div>
+        </div>
     </nav>
   );
 };

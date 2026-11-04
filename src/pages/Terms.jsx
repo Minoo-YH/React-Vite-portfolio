@@ -1,76 +1,6 @@
-import WindBackground from "../components/WindBackground";
-
 export default function Terms() {
   return (
-    <main
-      className="
-        relative
-        min-h-screen
-        overflow-hidden
-        bg-black
-        text-white
-      "
-    >
-      {/* =====================================================
-          WIND BACKGROUND
-      ===================================================== */}
-
-      <WindBackground />
-
-      {/* =====================================================
-          BACKGROUND OVERLAY
-      ===================================================== */}
-
-      <div
-        className="
-          pointer-events-none
-          fixed
-          inset-0
-          z-[1]
-          bg-gradient-to-b
-          from-black/30
-          via-black/60
-          to-black/85
-        "
-      />
-
-      {/* =====================================================
-          DECORATIVE GLOWS
-      ===================================================== */}
-
-      <div
-        className="
-          pointer-events-none
-          absolute
-          left-[-120px]
-          top-40
-          z-[1]
-          h-[300px]
-          w-[300px]
-          rounded-full
-          bg-green-400/[0.06]
-          blur-[120px]
-          sm:h-[400px]
-          sm:w-[400px]
-        "
-      />
-
-      <div
-        className="
-          pointer-events-none
-          absolute
-          right-[-150px]
-          top-[35%]
-          z-[1]
-          h-[350px]
-          w-[350px]
-          rounded-full
-          bg-blue-500/[0.06]
-          blur-[140px]
-          sm:h-[450px]
-          sm:w-[450px]
-        "
-      />
+    <main className="portfolio-page legal-page">
 
       {/* =====================================================
           PAGE CONTENT
@@ -78,21 +8,9 @@ export default function Terms() {
 
       <div
         className="
-          relative
-          z-10
           mx-auto
           w-full
           max-w-5xl
-          px-4
-          pb-16
-          pt-28
-          sm:px-6
-          sm:pb-20
-          sm:pt-32
-          md:pb-24
-          lg:px-8
-          lg:pb-32
-          lg:pt-36
         "
       >
         {/* ===================================================

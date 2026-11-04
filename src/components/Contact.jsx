@@ -1,8 +1,6 @@
 import { useState } from "react";
 import { FaEnvelope, FaPhone, FaMapMarkerAlt } from "react-icons/fa";
 
-import WindBackground from "./WindBackground";
-
 const Contact = () => {
   const [formData, setFormData] = useState({
     name: "",
@@ -61,93 +59,14 @@ const Contact = () => {
   return (
     <section
       id="contact"
-      className="
-        relative
-        min-h-screen
-        overflow-hidden
-        bg-black
-        py-16
-        text-white
-        sm:py-20
-        md:py-24
-        lg:py-32
-      "
+      className="contact-page relative overflow-hidden px-4 pb-16 pt-28 text-white sm:px-6 sm:pb-20 sm:pt-32 lg:px-8"
     >
-      {/* =====================================================
-          WIND BACKGROUND
-      ===================================================== */}
-
-      <WindBackground />
-
-      {/* =====================================================
-          BACKGROUND OVERLAY
-      ===================================================== */}
-
-      <div
-        className="
-          pointer-events-none
-          absolute
-          inset-0
-          z-[1]
-          bg-gradient-to-b
-          from-black/30
-          via-black/60
-          to-black/85
-        "
-      />
-
-      {/* =====================================================
-          DECORATIVE GLOWS
-      ===================================================== */}
-
-      <div
-        className="
-          pointer-events-none
-          absolute
-          left-[-100px]
-          top-[20%]
-          z-[1]
-          h-[280px]
-          w-[280px]
-          rounded-full
-          bg-green-400/[0.07]
-          blur-[120px]
-          sm:h-[400px]
-          sm:w-[400px]
-        "
-      />
-
-      <div
-        className="
-          pointer-events-none
-          absolute
-          right-[-120px]
-          top-[50%]
-          z-[1]
-          h-[300px]
-          w-[300px]
-          rounded-full
-          bg-blue-500/[0.07]
-          blur-[130px]
-          sm:h-[450px]
-          sm:w-[450px]
-        "
-      />
-
-      {/* =====================================================
-          CONTENT
-      ===================================================== */}
-
       <div
         className="
           relative
-          z-10
           mx-auto
           w-full
           max-w-7xl
-          px-4
-          sm:px-6
-          lg:px-8
         "
       >
         {/* ===================================================
@@ -159,64 +78,45 @@ const Contact = () => {
             mx-auto
             mb-12
             max-w-4xl
-            text-center
-            sm:mb-16
-            md:mb-20
-            lg:mb-24
+            text-left
+            sm:mb-14
           "
         >
           <p
             className="
-              text-xs
-              font-medium
-              uppercase
-              tracking-[0.25em]
-              text-green-400
-              sm:text-sm
-              sm:tracking-[0.35em]
+              portfolio-eyebrow
             "
           >
             Get In Touch
           </p>
 
-          <h2
+          <h1
             className="
-              mt-4
+              portfolio-display
+              mt-3
               break-words
-              text-4xl
-              font-extrabold
-              leading-tight
-              sm:text-5xl
-              md:text-6xl
+              text-5xl
+              sm:text-6xl
               lg:text-7xl
             "
           >
             <span
-              className="
-                bg-gradient-to-r
-                from-green-400
-                via-blue-400
-                to-cyan-400
-                bg-clip-text
-                text-transparent
-              "
+              className="portfolio-accent"
             >
               Let&apos;s Work Together
             </span>
-          </h2>
+          </h1>
 
           <p
             className="
-              mx-auto
               mt-6
-              max-w-3xl
+              max-w-2xl
               text-sm
               leading-7
               text-gray-400
-              sm:mt-8
+              sm:mt-5
               sm:text-base
-              sm:leading-8
-              md:text-lg
+              sm:leading-7
             "
           >
             I&apos;m always interested in exciting projects, full-time
@@ -246,68 +146,32 @@ const Contact = () => {
           ================================================= */}
 
           <div
-            className="
-              group
-              relative
-              overflow-hidden
-              rounded-2xl
-              border
-              border-white/10
-              bg-white/[0.03]
-              p-5
-              backdrop-blur-xl
-              transition-all
-              duration-500
-              sm:rounded-3xl
-              sm:p-7
-              md:p-8
-              lg:p-10
-              md:hover:border-green-400/20
-              md:hover:shadow-[0_0_40px_rgba(34,197,94,0.12)]
-            "
+            className="portfolio-card p-5 sm:p-7 lg:p-8"
           >
-            {/* Card Glow */}
-
-            <div
-              className="
-                pointer-events-none
-                absolute
-                inset-0
-                bg-gradient-to-br
-                from-green-400/[0.06]
-                via-blue-500/[0.04]
-                to-transparent
-                opacity-0
-                transition-opacity
-                duration-500
-                md:group-hover:opacity-100
-              "
-            />
-
-            <div className="relative z-10">
+            <div>
               <p
                 className="
                   mb-3
                   text-xs
                   uppercase
                   tracking-[0.25em]
-                  text-green-400
+                  portfolio-accent
                   sm:text-sm
                 "
               >
                 Contact Information
               </p>
 
-              <h3
+              <h2
                 className="
-                  text-3xl
+                  text-2xl
                   font-bold
                   leading-tight
-                  sm:text-4xl
+                  sm:text-3xl
                 "
               >
-                Let&apos;s Talk <span aria-hidden="true">👋</span>
-              </h3>
+                Let&apos;s Talk
+              </h2>
 
               <p
                 className="
@@ -337,8 +201,8 @@ const Contact = () => {
                   gap-3
                   rounded-full
                   border
-                  border-green-400/20
-                  bg-green-400/10
+                  border-[#a8b79c]/20
+                  bg-[#a8b79c]/[0.08]
                   px-4
                   py-2.5
                   sm:mt-8
@@ -352,10 +216,8 @@ const Contact = () => {
                     h-2.5
                     w-2.5
                     shrink-0
-                    animate-pulse
                     rounded-full
-                    bg-green-400
-                    shadow-[0_0_12px_rgba(74,222,128,0.8)]
+                    bg-[#a8b79c]
                   "
                 />
 
@@ -363,7 +225,7 @@ const Contact = () => {
                   className="
                     text-xs
                     font-medium
-                    text-green-300
+                    portfolio-accent
                     sm:text-sm
                     md:text-base
                   "
@@ -406,8 +268,8 @@ const Contact = () => {
                       justify-center
                       rounded-xl
                       border
-                      border-green-400/10
-                      bg-green-400/10
+                      border-white/10
+                      bg-white/[0.04]
                       transition-transform
                       duration-300
                       sm:h-14
@@ -419,7 +281,7 @@ const Contact = () => {
                     <FaEnvelope
                       className="
                         text-lg
-                        text-green-400
+                        portfolio-accent
                         sm:text-2xl
                       "
                     />
@@ -446,7 +308,7 @@ const Contact = () => {
                         text-white
                         transition-colors
                         duration-300
-                        hover:text-green-400
+                        hover:text-[#a8b79c]
                         sm:text-base
                         md:text-lg
                       "
@@ -477,8 +339,8 @@ const Contact = () => {
                       justify-center
                       rounded-xl
                       border
-                      border-blue-400/10
-                      bg-blue-400/10
+                      border-white/10
+                      bg-white/[0.04]
                       transition-transform
                       duration-300
                       sm:h-14
@@ -490,7 +352,7 @@ const Contact = () => {
                     <FaPhone
                       className="
                         text-lg
-                        text-blue-400
+                        portfolio-accent
                         sm:text-2xl
                       "
                     />
@@ -515,7 +377,7 @@ const Contact = () => {
                         text-white
                         transition-colors
                         duration-300
-                        hover:text-blue-400
+                        hover:text-[#a8b79c]
                         sm:text-base
                         md:text-lg
                       "
@@ -546,8 +408,8 @@ const Contact = () => {
                       justify-center
                       rounded-xl
                       border
-                      border-cyan-400/10
-                      bg-cyan-400/10
+                      border-white/10
+                      bg-white/[0.04]
                       transition-transform
                       duration-300
                       sm:h-14
@@ -559,7 +421,7 @@ const Contact = () => {
                     <FaMapMarkerAlt
                       className="
                         text-lg
-                        text-cyan-400
+                        portfolio-accent
                         sm:text-2xl
                       "
                     />
@@ -598,70 +460,34 @@ const Contact = () => {
           ================================================= */}
 
           <div
-            className="
-              group
-              relative
-              overflow-hidden
-              rounded-2xl
-              border
-              border-white/10
-              bg-white/[0.03]
-              p-5
-              backdrop-blur-xl
-              transition-all
-              duration-500
-              sm:rounded-3xl
-              sm:p-7
-              md:p-8
-              lg:p-10
-              md:hover:border-blue-400/20
-              md:hover:shadow-[0_0_40px_rgba(59,130,246,0.12)]
-            "
+            className="portfolio-card p-5 sm:p-6 lg:p-8"
           >
-            {/* Form Glow */}
-
-            <div
-              className="
-                pointer-events-none
-                absolute
-                inset-0
-                bg-gradient-to-br
-                from-blue-500/[0.05]
-                via-cyan-400/[0.03]
-                to-transparent
-                opacity-0
-                transition-opacity
-                duration-500
-                md:group-hover:opacity-100
-              "
-            />
-
-            <div className="relative z-10">
+            <div>
               <p
                 className="
                   mb-3
                   text-xs
                   uppercase
                   tracking-[0.25em]
-                  text-blue-400
+                  portfolio-accent
                   sm:text-sm
                 "
               >
                 Send A Message
               </p>
 
-              <h3
+              <h2
                 className="
                   mb-7
-                  text-3xl
+                  text-2xl
                   font-bold
                   leading-tight
-                  sm:text-4xl
-                  lg:mb-8
+                  sm:text-3xl
+                  lg:mb-7
                 "
               >
                 Tell Me About Your Project
-              </h3>
+              </h2>
 
               <form onSubmit={handleSubmit} className="space-y-5 sm:space-y-6">
                 {/* NAME */}
@@ -704,9 +530,12 @@ const Contact = () => {
                       transition-all
                       duration-300
                       placeholder:text-gray-600
-                      hover:border-green-400/30
-                      focus:border-green-400
-                      focus:shadow-[0_0_20px_rgba(34,197,94,0.15)]
+                      hover:border-white/20
+                      focus:border-[#a8b79c]/60
+                      focus-visible:outline
+                      focus-visible:outline-2
+                      focus-visible:outline-offset-2
+                      focus-visible:outline-[#a8b79c]
                       sm:rounded-2xl
                       sm:px-5
                       sm:py-4
@@ -755,9 +584,12 @@ const Contact = () => {
                       transition-all
                       duration-300
                       placeholder:text-gray-600
-                      hover:border-green-400/30
-                      focus:border-green-400
-                      focus:shadow-[0_0_20px_rgba(34,197,94,0.15)]
+                      hover:border-white/20
+                      focus:border-[#a8b79c]/60
+                      focus-visible:outline
+                      focus-visible:outline-2
+                      focus-visible:outline-offset-2
+                      focus-visible:outline-[#a8b79c]
                       sm:rounded-2xl
                       sm:px-5
                       sm:py-4
@@ -806,9 +638,12 @@ const Contact = () => {
                       transition-all
                       duration-300
                       placeholder:text-gray-600
-                      hover:border-green-400/30
-                      focus:border-green-400
-                      focus:shadow-[0_0_20px_rgba(34,197,94,0.15)]
+                      hover:border-white/20
+                      focus:border-[#a8b79c]/60
+                      focus-visible:outline
+                      focus-visible:outline-2
+                      focus-visible:outline-offset-2
+                      focus-visible:outline-[#a8b79c]
                       sm:rounded-2xl
                       sm:px-5
                       sm:py-4
@@ -822,30 +657,7 @@ const Contact = () => {
                 <button
                   type="submit"
                   disabled={loading}
-                  className="
-                    w-full
-                    rounded-full
-                    bg-gradient-to-r
-                    from-green-400
-                    via-emerald-400
-                    to-blue-500
-                    px-6
-                    py-3.5
-                    text-sm
-                    font-semibold
-                    text-black
-                    transition-all
-                    duration-300
-                    sm:py-4
-                    sm:text-base
-                    md:hover:-translate-y-1
-                    md:hover:scale-[1.02]
-                    md:hover:shadow-[0_0_35px_rgba(34,197,94,0.35)]
-                    disabled:cursor-not-allowed
-                    disabled:opacity-60
-                    disabled:hover:translate-y-0
-                    disabled:hover:scale-100
-                  "
+                  className="portfolio-button w-full disabled:cursor-not-allowed disabled:opacity-60"
                 >
                   {loading ? "Sending..." : "Send Message"}
                 </button>
@@ -868,7 +680,7 @@ const Contact = () => {
                       sm:text-base
                       ${
                         status.includes("success")
-                          ? "border-green-400/20 bg-green-400/10 text-green-300"
+                          ? "border-[#a8b79c]/20 bg-[#a8b79c]/[0.08] text-[#a8b79c]"
                           : "border-red-400/20 bg-red-400/10 text-red-300"
                       }
                     `}
