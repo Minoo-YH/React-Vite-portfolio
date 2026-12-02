@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+  <title id="title">Algorithm Performance Comparison concept</title>
+  <desc id="desc">A conceptual diagram of a sorting context selecting Bubble Sort, Insertion Sort, or Quick Sort and checking that the output is sorted. No benchmark results are shown.</desc>
+  <rect width="1200" height="750" rx="28" fill="#171815"/>
+  <circle cx="1060" cy="90" r="220" fill="#a8b79c" opacity=".06"/>
+  <text x="72" y="76" fill="#a8b79c" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3">JAVA · STRATEGY PATTERN</text>
+  <text x="72" y="136" fill="#f3f2eb" font-family="Arial, sans-serif" font-size="42" font-weight="700">Algorithm Performance</text>
+  <text x="72" y="174" fill="#a4a69e" font-family="Arial, sans-serif" font-size="20">Compare interchangeable sorting strategies on the same input</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="72" y="244" width="242" height="116" rx="18" fill="#22241f" stroke="#42473e"/>
+    <text x="98" y="281" fill="#a8b79c" font-size="15" font-weight="700" letter-spacing="1">INPUT ARRAYS</text>
+    <text x="98" y="320" fill="#f3f2eb" font-size="20" font-weight="700">30 + 10,000 items</text>
+    <text x="98" y="344" fill="#a4a69e" font-size="14">Same data copied for each run</text>
+
+    <path d="M322 302h52" stroke="#a8b79c" stroke-width="3"/>
+    <path d="m366 294 9 8-9 8" fill="none" stroke="#a8b79c" stroke-width="3"/>
+
+    <rect x="390" y="244" width="420" height="116" rx="18" fill="#252922" stroke="#718064" stroke-width="2"/>
+    <text x="600" y="286" fill="#a8b79c" font-size="15" font-weight="700" letter-spacing="2" text-anchor="middle">SORTING CONTEXT</text>
+    <text x="600" y="326" fill="#f3f2eb" font-size="23" font-weight="700" text-anchor="middle">Set strategy at runtime</text>
+
+    <path d="M600 362v34M600 396H213v24M600 396v24M600 396h387v24" fill="none" stroke="#697361" stroke-width="2"/>
+    <circle cx="600" cy="396" r="5" fill="#a8b79c"/>
+
+    <rect x="72" y="428" width="282" height="128" rx="16" fill="#20221d" stroke="#42473e"/>
+    <text x="213" y="474" fill="#f3f2eb" font-size="22" font-weight="700" text-anchor="middle">Bubble Sort</text>
+    <text x="213" y="512" fill="#a8b79c" font-size="15" text-anchor="middle">SortingStrategy</text>
+
+    <rect x="459" y="428" width="282" height="128" rx="16" fill="#20221d" stroke="#42473e"/>
+    <text x="600" y="474" fill="#f3f2eb" font-size="22" font-weight="700" text-anchor="middle">Insertion Sort</text>
+    <text x="600" y="512" fill="#a8b79c" font-size="15" text-anchor="middle">SortingStrategy</text>
+
+    <rect x="846" y="428" width="282" height="128" rx="16" fill="#20221d" stroke="#42473e"/>
+    <text x="987" y="474" fill="#f3f2eb" font-size="22" font-weight="700" text-anchor="middle">Quick Sort</text>
+    <text x="987" y="512" fill="#a8b79c" font-size="15" text-anchor="middle">SortingStrategy</text>
+
+    <path d="M213 558v35h774v-35" fill="none" stroke="#697361" stroke-width="2"/>
+    <path d="M600 593v30" stroke="#a8b79c" stroke-width="3"/>
+    <path d="m592 645 8 9 8-9" fill="none" stroke="#a8b79c" stroke-width="3"/>
+    <rect x="416" y="628" width="368" height="58" rx="14" fill="#30362d" stroke="#65705b"/>
+    <text x="600" y="664" fill="#e1e8dc" font-size="18" font-weight="700" text-anchor="middle">Verify sorted output · measure elapsed time</text>
+  </g>
+  <text x="72" y="716" fill="#a4a69e" font-family="Arial, sans-serif" font-size="15">CONCEPTUAL ILLUSTRATION · No benchmark results shown</text>
+</svg>

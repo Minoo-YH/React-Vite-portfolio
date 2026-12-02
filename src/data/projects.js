@@ -33,8 +33,285 @@ import kemiraSeoGeoImg from "../assets/kemira-seo-geo.png";
 import kemiraCommunicationsImg from "../assets/kemira-communications.png";
 import temperatureConverterImg from "../assets/temperature-converter.png";
 import temperaturePipelineImg from "../assets/temperature-converter-pipeline.png";
+import courseBridgeImg from "../assets/coursebridge-ai-results.png";
+import courseBridgeLandingImg from "../assets/coursebridge-ai-landing.png";
+import courseBridgeWizardImg from "../assets/coursebridge-ai-wizard.png";
+import courseBridgeGradingImg from "../assets/coursebridge-ai-grading.png";
+import courseBridgeHistoryImg from "../assets/coursebridge-ai-history.png";
+import cancerRiskImg from "../assets/cancer-risk-calculator.png";
+import cancerRiskDockerImg from "../assets/cancer-risk-calculator-docker.png";
+import mediatorChatImg from "../assets/mediator-chat-app.png";
+import bridgeMessagingImg from "../assets/bridge-pattern-messaging.png";
+import bridgeMessagingPushImg from "../assets/bridge-pattern-messaging-push.png";
+import computerBuilderImg from "../assets/computer-builder.png";
+import mementoImg from "../assets/memento-pattern-project.png";
+import calendarAdapterImg from "../assets/calendar-adapter.png";
+import customizablePrinterConceptImg from "../assets/customizable-printer-concept.svg";
+import algorithmPerformanceConceptImg from "../assets/algorithm-performance-concept.svg";
+import gameFrameworkConceptImg from "../assets/game-framework-concept.svg";
+import geminiLlmConceptImg from "../assets/gemini-llm-concept.svg";
 
 const projectRecords = [
+  {
+    projectTitle: "CourseBridge AI",
+    group: "python",
+    category: [
+      "react",
+      "typescript",
+      "python",
+      "flask",
+      "pydantic",
+      "gemini ai",
+      "mongodb",
+      "docker",
+    ],
+    imgPaths: [
+      courseBridgeLandingImg,
+      courseBridgeWizardImg,
+      courseBridgeImg,
+      courseBridgeGradingImg,
+      courseBridgeHistoryImg,
+    ],
+    imageAlts: [
+      "CourseBridge AI editorial landing page in a local development capture",
+      "Course audit wizard review screen in a local development capture",
+      "CourseBridge AI results dashboard in a local development capture",
+      "Grading criteria analysis results in a local development capture",
+      "Audit history dashboard from local development; history is disabled by default in the public demo",
+    ],
+    subtitle:
+      "Curriculum review prototype with workload calculations and evidence-grounded AI",
+    description:
+      "A curriculum review prototype combining deterministic ECTS workload calculations with optional Gemini-assisted analysis of learning outcomes, materials, and assessment criteria. Structured findings are validated and retained only when their quoted evidence appears in the named source. It is decision support for educator review, not an authoritative assessment.",
+    githubLink: "https://github.com/Minoo-YH/coursebridge-ai",
+    demoLink: "https://coursebridge-ai.onrender.com",
+    documentationLink:
+      "https://github.com/Minoo-YH/coursebridge-ai/blob/main/README.md",
+    evidenceLink: "https://github.com/Minoo-YH/coursebridge-ai/tree/main/tests",
+  },
+
+  {
+    projectTitle: "Cancer Risk Calculator",
+    group: "python",
+    category: [
+      "react",
+      "javascript",
+      "vite",
+      "python",
+      "flask",
+      "rest api",
+      "postgresql",
+      "docker",
+      "docker compose",
+    ],
+    imgPaths: [cancerRiskImg, cancerRiskDockerImg],
+    imageAlts: [
+      "Educational calculator interface displaying a fictional demonstration score",
+      "Cancer Risk Calculator running in the local Docker environment",
+    ],
+    subtitle:
+      "Full-stack educational demo with fictional scoring and API-backed persistence",
+    description:
+      "A React and Flask application that accepts example age, smoking-status, and family-history inputs, returns a fictional educational score, and stores the calculation in PostgreSQL. Docker Compose coordinates the application services. The score is not a clinical risk estimate, diagnosis, or medical advice.",
+    githubLink: "https://github.com/Minoo-YH/cancer-risk-calculator",
+    demoLink: "https://cancer-risk-calculator.vercel.app/",
+    documentationLink:
+      "https://github.com/Minoo-YH/cancer-risk-calculator/blob/main/README.md",
+  },
+
+  {
+    projectTitle: "Kemira AI Visibility Agent",
+    group: "python",
+    category: ["n8n", "javascript", "gemini ai", "automation"],
+    imgPaths: [
+      kemiraVisibilityImg,
+      kemiraSeoGeoImg,
+      kemiraCommunicationsImg,
+    ],
+    imageAlt: "n8n workflow for the Kemira AI Visibility Agent",
+    imageAlts: [
+      "n8n workflow for the Kemira AI Visibility Agent",
+      "n8n workflow for the low-cost SEO and GEO optimizer",
+      "n8n workflow monitoring communications and news changes",
+    ],
+    subtitle: "Independent AI automation prototype",
+    description:
+      "An independent AI automation prototype for website analysis, SEO/GEO checks, communications and news monitoring, and duplicate detection using n8n Data Tables. This is not an official Kemira project; no SEO ranking improvements are claimed.",
+    githubLink: "https://github.com/Minoo-YH/kemira-ai-visibility-agent",
+    documentationLink:
+      "https://github.com/Minoo-YH/kemira-ai-visibility-agent/blob/main/Kemira-GEO-Case-Study.md",
+    evidenceLink:
+      "https://github.com/Minoo-YH/kemira-ai-visibility-agent/tree/main/AI-Test-Evidence",
+  },
+
+  {
+    projectTitle: "Java Map Generator",
+    group: "java",
+    category: ["java", "factory method", "design patterns"],
+    imgPaths: [javaMapCityImg, javaMapWildernessImg],
+    imageAlt: "Generated city map output from the Java Map Generator",
+    imageAlts: [
+      "Generated city map with road, forest, and building tiles",
+      "Generated wilderness map with swamp, water, and forest tiles",
+    ],
+    subtitle: "Random RPG map generator using the Factory Method pattern",
+    description:
+      "A Java project that generates random RPG maps using the Factory Method design pattern. It creates city maps with road, forest, and building tiles, and wilderness maps with swamp, water, and forest tiles.",
+    githubLink: "https://github.com/Minoo-YH/Java-map-generator",
+  },
+
+  {
+    projectTitle: "Customizable Printer — Decorator Pattern",
+    group: "java",
+    category: ["java", "maven", "decorator pattern", "design patterns"],
+    imgPaths: [customizablePrinterConceptImg],
+    imageAlt:
+      "Conceptual illustration of the Decorator pattern printer pipeline, not an application screenshot",
+    subtitle: "Composable console printer with message decorators",
+    description:
+      "A Java project for practicing the Decorator pattern. A basic console printer can be wrapped with decorators that transform messages into XML or encode them before printing.",
+    githubLink:
+      "https://github.com/Minoo-YH/customizable-printer-decorator",
+  },
+
+  {
+    projectTitle: "Mediator Chat App",
+    group: "java",
+    category: ["java", "javafx", "maven", "mediator pattern", "design patterns"],
+    imgPaths: [mediatorChatImg],
+    imageAlt: "JavaFX chat application showing its separate user chat windows",
+    subtitle: "JavaFX multi-window chat illustrating the Mediator pattern",
+    description:
+      "A local JavaFX chat application with separate windows for three users. A ChatRoom mediator manages recipient selection and message delivery, so clients communicate through the mediator rather than directly. The Maven project separates UI controllers from the messaging logic and runs without network connections.",
+    githubLink: "https://github.com/Minoo-YH/MediatorChatApp",
+    documentationLink:
+      "https://github.com/Minoo-YH/MediatorChatApp/blob/main/README.md",
+  },
+
+  {
+    projectTitle: "Bridge Pattern Messaging",
+    group: "java",
+    category: ["java", "bridge pattern", "design patterns", "oop"],
+    imgPaths: [bridgeMessagingImg, bridgeMessagingPushImg],
+    imageAlt: "Console output from the Java Bridge-pattern messaging example",
+    imageAlts: [
+      "Console output from the original Java messaging implementations",
+      "Console output demonstrating the added push-notification implementation",
+    ],
+    subtitle: "Java messaging example extending the Bridge pattern",
+    description:
+      "A Java messaging example separates message types from delivery implementations using the Bridge pattern. Personal and business messages work with email, SMS, and instant messaging; a push-notification implementation adds another delivery method without changing the message classes. The README documents manual compilation and run checks.",
+    githubLink: "https://github.com/Minoo-YH/bridge-pattern-messaging",
+    documentationLink:
+      "https://github.com/Minoo-YH/bridge-pattern-messaging/blob/main/README.md",
+  },
+
+  {
+    projectTitle: "Algorithm Performance Comparison",
+    group: "java",
+    category: ["java", "strategy pattern", "sorting algorithms"],
+    imgPaths: [algorithmPerformanceConceptImg],
+    imageAlt:
+      "Conceptual diagram of interchangeable sorting strategies, with no benchmark results shown",
+    subtitle: "Comparison of sorting strategies in Java",
+    description:
+      "A Java project comparing Bubble Sort, Insertion Sort, and Quick Sort through a shared sorting strategy interface. It measures execution time with System.nanoTime() on sample arrays and verifies that the results are sorted.",
+    githubLink:
+      "https://github.com/Minoo-YH/algorithm-performance-comparison",
+  },
+
+  {
+    projectTitle: "Game Framework — Template Method",
+    group: "java",
+    category: ["java", "template method", "design patterns"],
+    imgPaths: [gameFrameworkConceptImg],
+    imageAlt:
+      "Conceptual illustration of the Template Method dice-game loop, not a running game screenshot",
+    subtitle: "Dice game demonstrating the Template Method pattern",
+    description:
+      "A Java dice game demonstrating the Template Method design pattern. The Game class defines the game structure and DiceGame implements the rules; players take turns rolling, and the first player to reach 20 points wins.",
+    githubLink: "https://github.com/Minoo-YH/game-framework-template-method",
+  },
+
+  {
+    projectTitle: "Computer Builder",
+    group: "java",
+    category: ["java", "builder pattern", "design patterns", "oop"],
+    imgPaths: [computerBuilderImg],
+    imageAlt: "Java console output showing gaming and office computer configurations",
+    subtitle: "Java computer configuration builder using the Builder pattern",
+    description:
+      "A Java Builder-pattern example that constructs gaming and office computer configurations. A shared builder interface and dedicated concrete builders set the components, while a director coordinates the construction steps.",
+    githubLink: "https://github.com/Minoo-YH/ComputerBuilder",
+    documentationLink:
+      "https://github.com/Minoo-YH/ComputerBuilder/blob/main/README.md",
+  },
+
+  {
+    projectTitle: "Memento Pattern Project",
+    group: "java",
+    category: ["java", "javafx", "maven", "memento pattern", "design patterns"],
+    imgPaths: [mementoImg],
+    imageAlt: "JavaFX interface for the Memento pattern history application",
+    subtitle: "JavaFX state history with undo, redo, and restoration",
+    description:
+      "A JavaFX Memento-pattern assignment that extends a GUI state example with redo support, a timestamped history window, and restoration of a selected saved state. Undo remains available through Ctrl+Z, with redo on Ctrl+Y.",
+    githubLink: "https://github.com/Minoo-YH/momento",
+    documentationLink:
+      "https://github.com/Minoo-YH/momento/blob/main/README.md",
+  },
+
+  {
+    projectTitle: "Calendar Adapter",
+    group: "java",
+    category: ["java", "adapter pattern", "design patterns"],
+    imgPaths: [calendarAdapterImg],
+    imageAlt: "Calendar Adapter console output showing a date advanced by ten days",
+    subtitle: "Java adapter for date operations backed by Calendar",
+    description:
+      "A small Java Adapter-pattern example that exposes date-setting, date-reading, and day-advancement operations through a NewDateInterface. CalendarToNewDateAdapter delegates those operations to java.util.Calendar, and the main program demonstrates advancing a date across a month boundary.",
+    githubLink: "https://github.com/Minoo-YH/CalendarAdapter",
+    documentationLink:
+      "https://github.com/Minoo-YH/CalendarAdapter/blob/main/README.md",
+  },
+
+  {
+    projectTitle: "Gemini LLM — Text Generation & Dynamic Prompts",
+    group: "python",
+    category: [
+      "gemini",
+      "llm",
+      "ai",
+      "node.js",
+      "express",
+      "rest api",
+      "postman",
+    ],
+    imgPaths: [geminiImg, geminiLlmConceptImg],
+    imageAlt:
+      "Existing portfolio illustration for Gemini text generation and dynamic prompts",
+    imageAlts: [
+      "Existing portfolio illustration for Gemini text generation and dynamic prompts",
+      "Conceptual illustration of the Gemini API request flow, not a live API response",
+    ],
+    subtitle:
+      "Google Gemini LLM integration with static and dynamic prompt generation",
+    description:
+      "An AI and LLM project focused on integrating Google Gemini into a backend application. The project demonstrates text generation with static and dynamic prompts, structured responses, REST API endpoints, input validation, error handling, and testing with Postman.",
+    githubLink: "https://github.com/Minoo-YH/Gemini",
+    architecture: [
+      { component: "Backend/API", details: "Node.js and Express REST API" },
+      { component: "AI integration", details: "Google Gemini" },
+    ],
+    engineeringEvidence: [
+      {
+        area: "Input and errors",
+        details: "Input validation and error handling",
+      },
+      { area: "API testing", details: "Postman testing" },
+    ],
+  },
+
   /* ===========================================================
      FEATURED PROJECTS
   =========================================================== */
@@ -260,37 +537,6 @@ const projectRecords = [
   /* ===========================================================
      AI / PYTHON
   =========================================================== */
-
-  {
-    projectTitle: "Gemini LLM — Text Generation & Dynamic Prompts",
-    group: "python",
-    category: [
-      "gemini",
-      "llm",
-      "ai",
-      "node.js",
-      "express",
-      "rest api",
-      "postman",
-    ],
-    imgPaths: [geminiImg],
-    subtitle:
-      "Google Gemini LLM integration with static and dynamic prompt generation",
-    description:
-      "An AI and LLM project focused on integrating Google Gemini into a backend application. The project demonstrates text generation with static and dynamic prompts, structured responses, REST API endpoints, input validation, error handling, and testing with Postman.",
-    githubLink: "https://github.com/Minoo-YH/Gemini",
-    architecture: [
-      { component: "Backend/API", details: "Node.js and Express REST API" },
-      { component: "AI integration", details: "Google Gemini" },
-    ],
-    engineeringEvidence: [
-      {
-        area: "Input and errors",
-        details: "Input validation and error handling",
-      },
-      { area: "API testing", details: "Postman testing" },
-    ],
-  },
 
   {
     projectTitle: "Metropolia AI Service Router",
@@ -572,47 +818,6 @@ const projectRecords = [
   },
 
   {
-    projectTitle: "Kemira AI Visibility Agent",
-    group: "python",
-    category: ["n8n", "javascript", "gemini ai", "automation"],
-    imgPaths: [
-      kemiraVisibilityImg,
-      kemiraSeoGeoImg,
-      kemiraCommunicationsImg,
-    ],
-    imageAlt: "n8n workflow for the Kemira AI Visibility Agent",
-    imageAlts: [
-      "n8n workflow for the Kemira AI Visibility Agent",
-      "n8n workflow for the low-cost SEO and GEO optimizer",
-      "n8n workflow monitoring communications and news changes",
-    ],
-    subtitle: "Independent AI automation prototype",
-    description:
-      "An independent AI automation prototype for website analysis, SEO/GEO checks, communications and news monitoring, and duplicate detection using n8n Data Tables. This is not an official Kemira project; no SEO ranking improvements are claimed.",
-    githubLink: "https://github.com/Minoo-YH/kemira-ai-visibility-agent",
-    documentationLink:
-      "https://github.com/Minoo-YH/kemira-ai-visibility-agent/blob/main/Kemira-GEO-Case-Study.md",
-    evidenceLink:
-      "https://github.com/Minoo-YH/kemira-ai-visibility-agent/tree/main/AI-Test-Evidence",
-  },
-
-  {
-    projectTitle: "Java Map Generator",
-    group: "java",
-    category: ["java", "factory method", "design patterns"],
-    imgPaths: [javaMapCityImg, javaMapWildernessImg],
-    imageAlt: "Generated city map output from the Java Map Generator",
-    imageAlts: [
-      "Generated city map with road, forest, and building tiles",
-      "Generated wilderness map with swamp, water, and forest tiles",
-    ],
-    subtitle: "Random RPG map generator using the Factory Method pattern",
-    description:
-      "A Java project that generates random RPG maps using the Factory Method design pattern. It creates city maps with road, forest, and building tiles, and wilderness maps with swamp, water, and forest tiles.",
-    githubLink: "https://github.com/Minoo-YH/Java-map-generator",
-  },
-
-  {
     projectTitle: "Customer Feedback Handler",
     group: "java",
     category: ["java", "chain of responsibility", "design patterns"],
@@ -623,40 +828,6 @@ const projectRecords = [
     githubLink: "https://github.com/Minoo-YH/customer-feedback-handler",
   },
 
-  {
-    projectTitle: "Customizable Printer — Decorator Pattern",
-    group: "java",
-    category: ["java", "maven", "decorator pattern", "design patterns"],
-    imgPaths: [],
-    subtitle: "Composable console printer with message decorators",
-    description:
-      "A Java project for practicing the Decorator pattern. A basic console printer can be wrapped with decorators that transform messages into XML or encode them before printing.",
-    githubLink:
-      "https://github.com/Minoo-YH/customizable-printer-decorator",
-  },
-
-  {
-    projectTitle: "Algorithm Performance Comparison",
-    group: "java",
-    category: ["java", "strategy pattern", "sorting algorithms"],
-    imgPaths: [],
-    subtitle: "Comparison of sorting strategies in Java",
-    description:
-      "A Java project comparing Bubble Sort, Insertion Sort, and Quick Sort through a shared sorting strategy interface. It measures execution time with System.nanoTime() on sample arrays and verifies that the results are sorted.",
-    githubLink:
-      "https://github.com/Minoo-YH/algorithm-performance-comparison",
-  },
-
-  {
-    projectTitle: "Game Framework — Template Method",
-    group: "java",
-    category: ["java", "template method", "design patterns"],
-    imgPaths: [],
-    subtitle: "Dice game demonstrating the Template Method pattern",
-    description:
-      "A Java dice game demonstrating the Template Method design pattern. The Game class defines the game structure and DiceGame implements the rules; players take turns rolling, and the first player to reach 20 points wins.",
-    githubLink: "https://github.com/Minoo-YH/game-framework-template-method",
-  },
 ];
 
 export const projectCategories = [
@@ -1324,6 +1495,234 @@ const projectMetadata = {
       "Dice game with players taking turns",
       "First player to reach 20 points wins",
       "Demonstrates the Template Method design pattern",
+    ],
+  },
+  "CourseBridge AI": {
+    slug: "coursebridge-ai",
+    category: "ai-automation",
+    technologies: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "Python",
+      "Flask",
+      "Pydantic",
+      "Google GenAI",
+      "MongoDB",
+      "Docker",
+      "Gunicorn",
+    ],
+    type: "Independent student project",
+    role: "Solo Developer",
+    responsibilities:
+      "Developed a curriculum review prototype with deterministic workload calculations, optional Gemini analysis, exact-source quote verification, and optional MongoDB persistence.",
+    architecture: [
+      { component: "Frontend", details: "React and TypeScript application" },
+      { component: "Backend/API", details: "Flask application serving the UI and API" },
+      {
+        component: "Services",
+        details: "Workload calculation, structured audit, and evidence verification",
+      },
+      {
+        component: "Persistence",
+        details: "Optional MongoDB history, disabled by default",
+      },
+    ],
+    engineeringEvidence: [
+      {
+        area: "AI output validation",
+        details:
+          "Pydantic schemas validate structured findings and source quotes are checked against the named input.",
+      },
+      {
+        area: "Testing and CI",
+        details:
+          "Pytest coverage includes API, schemas, services, repositories, and evidence verification; GitHub Actions also checks the frontend and Docker build.",
+      },
+    ],
+    features: [
+      "Calculates expected course workload from ECTS and compares it with entered hours",
+      "Optionally analyses learning outcomes, materials, and assessment criteria with Gemini",
+      "Returns only findings with quoted text present in the named source",
+      "Supports optional audit persistence and history",
+    ],
+  },
+  "Cancer Risk Calculator": {
+    slug: "cancer-risk-calculator",
+    category: "full-stack-backend",
+    technologies: [
+      "React",
+      "JavaScript",
+      "Vite",
+      "CSS",
+      "Python",
+      "Flask",
+      "PostgreSQL",
+      "Docker",
+      "Docker Compose",
+      "Nginx",
+    ],
+    type: "Independent project",
+    role: "Solo Developer",
+    responsibilities:
+      "Built a React frontend and Flask API for a fictional educational score, connected the calculation to PostgreSQL persistence, and configured the multi-service Docker setup.",
+    architecture: [
+      { component: "Frontend", details: "React application built with Vite" },
+      { component: "Backend/API", details: "Flask REST API" },
+      { component: "Database", details: "PostgreSQL calculation records" },
+      {
+        component: "Containerization",
+        details: "Docker Compose with Nginx serving the frontend",
+      },
+    ],
+    engineeringEvidence: [
+      {
+        area: "Input validation",
+        details:
+          "The API validates age, smoking status, and family-history values before calculating.",
+      },
+      {
+        area: "Testing",
+        details: "A backend API test module is included.",
+      },
+    ],
+    features: [
+      "Collects example age, smoking-status, and family-history inputs",
+      "Calculates and stores a fictional educational score",
+      "Provides health-check and calculation API endpoints",
+      "Includes Docker Compose setup and deployment documentation",
+    ],
+  },
+  "Mediator Chat App": {
+    slug: "mediator-chat-app",
+    category: "java-software-engineering",
+    technologies: ["Java", "JavaFX", "Maven"],
+    type: "Java assignment",
+    role: "Project Developer",
+    responsibilities:
+      "Implemented a local JavaFX chat interface and Mediator-based message delivery for three users.",
+    architecture: [
+      { component: "User interface", details: "JavaFX chat windows and controllers" },
+      {
+        component: "Mediator",
+        details: "ChatRoom registers clients and routes messages to recipients",
+      },
+    ],
+    features: [
+      "Separate chat windows for Alice, Bob, and Charlie",
+      "Recipient selection and message input",
+      "Centralized message routing through a ChatRoom mediator",
+      "Local operation without network connections",
+    ],
+  },
+  "Bridge Pattern Messaging": {
+    slug: "bridge-pattern-messaging",
+    category: "java-software-engineering",
+    technologies: ["Java"],
+    type: "Java design pattern assignment",
+    role: "Project Developer",
+    responsibilities:
+      "Extended a Java messaging example with a push-notification implementation and added it to the program demonstration.",
+    architecture: [
+      {
+        component: "Abstraction",
+        details: "Message types include personal and business messages",
+      },
+      {
+        component: "Implementation",
+        details:
+          "Delivery implementations include email, SMS, instant messaging, and push notification",
+      },
+    ],
+    engineeringEvidence: [
+      {
+        area: "Manual verification",
+        details:
+          "The README documents compiling and running the original methods and the added push-notification example.",
+      },
+    ],
+    features: [
+      "Separates message types from delivery implementations with the Bridge pattern",
+      "Supports email, SMS, and instant-message output",
+      "Adds a push-notification implementation without changing message classes",
+    ],
+  },
+  "Computer Builder": {
+    slug: "computer-builder",
+    category: "java-software-engineering",
+    technologies: ["Java"],
+    type: "Java design pattern assignment",
+    role: "Project Developer",
+    responsibilities:
+      "Implemented gaming and office computer builders and used a director to coordinate their construction steps.",
+    architecture: [
+      { component: "Product", details: "Computer stores the configured components" },
+      {
+        component: "Builders",
+        details: "GamingComputerBuilder and OfficeComputerBuilder implement ComputerBuilder",
+      },
+      {
+        component: "Director",
+        details: "ComputerDirector invokes the construction steps",
+      },
+    ],
+    features: [
+      "Builds gaming and office computer configurations",
+      "Configures processor, RAM, storage, graphics card, and operating system",
+      "Demonstrates the Builder pattern with a shared interface and director",
+    ],
+  },
+  "Memento Pattern Project": {
+    slug: "memento-pattern-project",
+    category: "java-software-engineering",
+    technologies: ["Java", "JavaFX", "Maven"],
+    type: "Java design pattern assignment",
+    role: "Project Developer",
+    responsibilities:
+      "Extended a JavaFX course example with redo, a timestamped history window, and restoration of selected saved states.",
+    architecture: [
+      { component: "User interface", details: "JavaFX state editor and history window" },
+      {
+        component: "State history",
+        details: "Memento objects preserve and restore saved GUI states",
+      },
+    ],
+    features: [
+      "Undo changes with Ctrl+Z and redo with Ctrl+Y",
+      "View saved states with timestamps",
+      "Select a saved state from the history window and restore it",
+    ],
+  },
+  "Calendar Adapter": {
+    slug: "calendar-adapter",
+    category: "java-software-engineering",
+    technologies: ["Java", "java.util.Calendar"],
+    type: "Java design pattern assignment",
+    role: "Project Developer",
+    responsibilities:
+      "Implemented a date-operation interface and an adapter that delegates its operations to java.util.Calendar.",
+    architecture: [
+      {
+        component: "Target interface",
+        details: "NewDateInterface defines date access and day advancement operations",
+      },
+      {
+        component: "Adapter",
+        details: "CalendarToNewDateAdapter translates those operations to Calendar",
+      },
+    ],
+    engineeringEvidence: [
+      {
+        area: "Demonstration",
+        details:
+          "The main program and README show a date advanced across a month boundary.",
+      },
+    ],
+    features: [
+      "Sets and reads day, month, and year through a small interface",
+      "Advances a date by a requested number of days",
+      "Demonstrates the Adapter pattern with java.util.Calendar",
     ],
   },
 };

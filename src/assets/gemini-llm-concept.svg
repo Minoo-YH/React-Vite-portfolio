@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+  <title id="title">Gemini LLM text generation concept</title>
+  <desc id="desc">A conceptual architecture diagram showing static or dynamic prompts sent through an Express API to Gemini, with generated text returned to the caller. No credentials or runtime capture are shown.</desc>
+  <rect width="1200" height="750" rx="28" fill="#171815"/>
+  <circle cx="1060" cy="90" r="220" fill="#a8b79c" opacity=".06"/>
+  <text x="72" y="76" fill="#a8b79c" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3">NODE.JS · EXPRESS · GEMINI</text>
+  <text x="72" y="136" fill="#f3f2eb" font-family="Arial, sans-serif" font-size="42" font-weight="700">Text Generation &amp; Dynamic Prompts</text>
+  <text x="72" y="174" fill="#a4a69e" font-family="Arial, sans-serif" font-size="20">Conceptual view of the request and response flow</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="72" y="258" width="264" height="224" rx="18" fill="#22241f" stroke="#42473e"/>
+    <text x="102" y="298" fill="#a8b79c" font-size="15" font-weight="700" letter-spacing="2">PROMPT INPUT</text>
+    <rect x="102" y="326" width="204" height="56" rx="12" fill="#30362d"/>
+    <text x="204" y="361" fill="#e1e8dc" font-size="18" font-weight="700" text-anchor="middle">Static prompt</text>
+    <rect x="102" y="398" width="204" height="56" rx="12" fill="#30362d"/>
+    <text x="204" y="433" fill="#e1e8dc" font-size="18" font-weight="700" text-anchor="middle">Dynamic prompt</text>
+
+    <path d="M344 370h60" stroke="#a8b79c" stroke-width="3"/>
+    <path d="m397 362 9 8-9 8" fill="none" stroke="#a8b79c" stroke-width="3"/>
+
+    <rect x="422" y="258" width="310" height="224" rx="18" fill="#22241f" stroke="#65705b"/>
+    <text x="577" y="302" fill="#a8b79c" font-size="15" font-weight="700" letter-spacing="2" text-anchor="middle">EXPRESS REST API</text>
+    <text x="577" y="354" fill="#f3f2eb" font-size="24" font-weight="700" text-anchor="middle">Validate request</text>
+    <text x="577" y="391" fill="#c2c5bc" font-size="17" text-anchor="middle">Build prompt · call model</text>
+    <rect x="487" y="418" width="180" height="38" rx="10" fill="#30362d"/>
+    <text x="577" y="443" fill="#dce4d6" font-size="14" font-family="monospace" text-anchor="middle">/api/generate-text1</text>
+
+    <path d="M740 370h60" stroke="#a8b79c" stroke-width="3"/>
+    <path d="m793 362 9 8-9 8" fill="none" stroke="#a8b79c" stroke-width="3"/>
+
+    <rect x="818" y="258" width="310" height="224" rx="18" fill="#252922" stroke="#718064" stroke-width="2"/>
+    <circle cx="973" cy="320" r="28" fill="#30362d"/>
+    <path d="M973 301v38M954 320h38M960 307l26 26M986 307l-26 26" stroke="#a8b79c" stroke-width="2" opacity=".9"/>
+    <text x="973" y="378" fill="#f3f2eb" font-size="25" font-weight="700" text-anchor="middle">Gemini model</text>
+    <text x="973" y="416" fill="#c2c5bc" font-size="17" text-anchor="middle">Generated text response</text>
+    <text x="973" y="447" fill="#a4a69e" font-size="15" text-anchor="middle">No key or credentials shown</text>
+
+    <path d="M972 492v48H228v-48" fill="none" stroke="#697361" stroke-width="2"/>
+    <path d="m220 501 8-9 8 9" fill="none" stroke="#a8b79c" stroke-width="2"/>
+    <rect x="398" y="520" width="404" height="68" rx="16" fill="#20221d" stroke="#42473e"/>
+    <text x="600" y="562" fill="#e1e8dc" font-size="19" font-weight="700" text-anchor="middle">Return generated text to the API caller</text>
+  </g>
+  <text x="72" y="682" fill="#a4a69e" font-family="Arial, sans-serif" font-size="15">CONCEPTUAL ILLUSTRATION · Not an application screenshot or live API response</text>
+</svg>

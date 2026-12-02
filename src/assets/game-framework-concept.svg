@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+  <title id="title">Game Framework Template Method concept</title>
+  <desc id="desc">A conceptual flow of the Template Method game loop: initialize, play turns, check the end condition, and display the winner. The dice game ends when a player reaches 20 points.</desc>
+  <rect width="1200" height="750" rx="28" fill="#171815"/>
+  <circle cx="1060" cy="90" r="220" fill="#a8b79c" opacity=".06"/>
+  <text x="72" y="76" fill="#a8b79c" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3">JAVA · TEMPLATE METHOD</text>
+  <text x="72" y="136" fill="#f3f2eb" font-family="Arial, sans-serif" font-size="42" font-weight="700">Game Framework</text>
+  <text x="72" y="174" fill="#a4a69e" font-family="Arial, sans-serif" font-size="20">A fixed game structure with rules supplied by DiceGame</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="72" y="250" width="260" height="122" rx="18" fill="#22241f" stroke="#65705b"/>
+    <circle cx="112" cy="290" r="18" fill="#30362d"/>
+    <text x="112" y="297" fill="#a8b79c" font-size="18" font-weight="700" text-anchor="middle">1</text>
+    <text x="146" y="296" fill="#f3f2eb" font-size="22" font-weight="700">Initialize game</text>
+    <text x="104" y="340" fill="#a4a69e" font-size="16">Prepare player scores</text>
+
+    <path d="M338 311h34" stroke="#a8b79c" stroke-width="3"/>
+    <path d="m365 303 9 8-9 8" fill="none" stroke="#a8b79c" stroke-width="3"/>
+
+    <rect x="386" y="250" width="260" height="122" rx="18" fill="#22241f" stroke="#65705b"/>
+    <circle cx="426" cy="290" r="18" fill="#30362d"/>
+    <text x="426" y="297" fill="#a8b79c" font-size="18" font-weight="700" text-anchor="middle">2</text>
+    <text x="460" y="296" fill="#f3f2eb" font-size="22" font-weight="700">Play a turn</text>
+    <text x="418" y="340" fill="#a4a69e" font-size="16">DiceGame rolls and scores</text>
+
+    <path d="M652 311h34" stroke="#a8b79c" stroke-width="3"/>
+    <path d="m679 303 9 8-9 8" fill="none" stroke="#a8b79c" stroke-width="3"/>
+
+    <rect x="700" y="250" width="260" height="122" rx="18" fill="#22241f" stroke="#65705b"/>
+    <circle cx="740" cy="290" r="18" fill="#30362d"/>
+    <text x="740" y="297" fill="#a8b79c" font-size="18" font-weight="700" text-anchor="middle">3</text>
+    <text x="774" y="296" fill="#f3f2eb" font-size="22" font-weight="700">Check game end</text>
+    <text x="732" y="340" fill="#a4a69e" font-size="16">Has a score reached 20?</text>
+
+    <path d="M966 311h34" stroke="#a8b79c" stroke-width="3"/>
+    <path d="m993 303 9 8-9 8" fill="none" stroke="#a8b79c" stroke-width="3"/>
+
+    <rect x="1014" y="250" width="114" height="122" rx="18" fill="#30362d" stroke="#718064"/>
+    <text x="1071" y="296" fill="#a8b79c" font-size="15" font-weight="700" text-anchor="middle">YES</text>
+    <text x="1071" y="330" fill="#f3f2eb" font-size="17" font-weight="700" text-anchor="middle">Winner</text>
+    <text x="1071" y="351" fill="#f3f2eb" font-size="17" font-weight="700" text-anchor="middle">announced</text>
+
+    <path d="M830 380v88H516v-84" fill="none" stroke="#697361" stroke-width="2"/>
+    <path d="m508 393 8-9 8 9" fill="none" stroke="#a8b79c" stroke-width="2"/>
+    <text x="672" y="458" fill="#a4a69e" font-size="15" text-anchor="middle">NO · continue with next player's turn</text>
+
+    <rect x="72" y="540" width="1056" height="112" rx="18" fill="#20221d" stroke="#34382f"/>
+    <text x="104" y="584" fill="#a8b79c" font-size="15" font-weight="700" letter-spacing="2">TEMPLATE METHOD</text>
+    <text x="104" y="620" fill="#f3f2eb" font-size="20">Game.play() coordinates the loop; DiceGame provides each step's game-specific behavior.</text>
+  </g>
+  <text x="72" y="708" fill="#a4a69e" font-family="Arial, sans-serif" font-size="15">CONCEPTUAL ILLUSTRATION · Not a running game screenshot</text>
+</svg>

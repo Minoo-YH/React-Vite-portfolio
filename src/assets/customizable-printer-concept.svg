@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+  <title id="title">Customizable Printer decorator pattern concept</title>
+  <desc id="desc">A conceptual flow showing a message passed through Base64 and XML decorators before console output. This is not an application screenshot.</desc>
+  <rect width="1200" height="750" rx="28" fill="#171815"/>
+  <circle cx="1060" cy="90" r="220" fill="#a8b79c" opacity=".06"/>
+  <text x="72" y="76" fill="#a8b79c" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3">JAVA · DECORATOR PATTERN</text>
+  <text x="72" y="136" fill="#f3f2eb" font-family="Arial, sans-serif" font-size="42" font-weight="700">Customizable Printer</text>
+  <text x="72" y="174" fill="#a4a69e" font-family="Arial, sans-serif" font-size="20">Compose message transformations without changing the basic printer</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="64" y="250" width="238" height="214" rx="18" fill="#22241f" stroke="#42473e"/>
+    <circle cx="94" cy="282" r="7" fill="#a8b79c"/>
+    <text x="84" y="326" fill="#a8b79c" font-size="16" font-weight="700" letter-spacing="1">MESSAGE</text>
+    <text x="84" y="378" fill="#f3f2eb" font-size="25" font-family="monospace">Hello World!</text>
+    <text x="84" y="425" fill="#a4a69e" font-size="16">Input text</text>
+
+    <path d="M310 357h29" stroke="#a8b79c" stroke-width="3"/>
+    <path d="m333 349 9 8-9 8" fill="none" stroke="#a8b79c" stroke-width="3"/>
+
+    <rect x="350" y="250" width="238" height="214" rx="18" fill="#22241f" stroke="#65705b"/>
+    <text x="374" y="294" fill="#a8b79c" font-size="16" font-weight="700" letter-spacing="1">DECORATOR 01</text>
+    <text x="374" y="340" fill="#f3f2eb" font-size="24" font-weight="700">EncryptedPrinter</text>
+    <text x="374" y="377" fill="#c6c8c0" font-size="17">Encodes the message</text>
+    <rect x="374" y="402" width="188" height="38" rx="9" fill="#30362d"/>
+    <text x="389" y="427" fill="#dbe4d4" font-size="15" font-family="monospace">Base64</text>
+
+    <path d="M596 357h29" stroke="#a8b79c" stroke-width="3"/>
+    <path d="m619 349 9 8-9 8" fill="none" stroke="#a8b79c" stroke-width="3"/>
+
+    <rect x="636" y="250" width="238" height="214" rx="18" fill="#22241f" stroke="#65705b"/>
+    <text x="660" y="294" fill="#a8b79c" font-size="16" font-weight="700" letter-spacing="1">DECORATOR 02</text>
+    <text x="660" y="340" fill="#f3f2eb" font-size="24" font-weight="700">XMLPrinter</text>
+    <text x="660" y="377" fill="#c6c8c0" font-size="17">Wraps the encoded text</text>
+    <rect x="660" y="402" width="188" height="38" rx="9" fill="#30362d"/>
+    <text x="675" y="427" fill="#dbe4d4" font-size="15" font-family="monospace">&lt;message&gt;…&lt;/message&gt;</text>
+
+    <path d="M882 357h29" stroke="#a8b79c" stroke-width="3"/>
+    <path d="m905 349 9 8-9 8" fill="none" stroke="#a8b79c" stroke-width="3"/>
+
+    <rect x="922" y="250" width="214" height="214" rx="18" fill="#22241f" stroke="#42473e"/>
+    <text x="946" y="294" fill="#a8b79c" font-size="16" font-weight="700" letter-spacing="1">OUTPUT</text>
+    <text x="946" y="340" fill="#f3f2eb" font-size="20" font-weight="700">Console</text>
+    <text x="946" y="382" fill="#c6c8c0" font-size="15" font-family="monospace">&lt;message&gt;</text>
+    <text x="946" y="408" fill="#c6c8c0" font-size="15" font-family="monospace">SGVsbG8g…</text>
+    <text x="946" y="434" fill="#c6c8c0" font-size="15" font-family="monospace">&lt;/message&gt;</text>
+  </g>
+
+  <rect x="64" y="538" width="1072" height="104" rx="16" fill="#20221d" stroke="#34382f"/>
+  <text x="92" y="580" fill="#a8b79c" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2">CONCEPTUAL ILLUSTRATION</text>
+  <text x="92" y="612" fill="#b9bbb3" font-family="Arial, sans-serif" font-size="18">Pattern diagram only — not a screenshot or runtime capture.</text>
+</svg>
